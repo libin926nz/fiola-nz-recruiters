@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NZ Engineering Recruiters — Fiola求职猎头指南</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --forest: #1a3a2a;
+  --moss: #2d5a3d;
+  --sage: #4a7c5a;
+  --mint: #7ab896;
+  --pale: #c8dfd0;
+  --cream: #f5f0e8;
+  --sand: #ede5d4;
+  --ink: #1a1a1a;
+  --muted: #5a5a5a;
+  --light: #8a8a8a;
+  --gold: #c8933a;
+  --gold-pale: #f5e6c8;
+  --red: #a83232;
+  --red-pale: #f5e0e0;
+  --blue: #2a4a7a;
+  --blue-pale: #dce8f5;
+  --white: #ffffff;
+  --card-bg: #ffffff;
+  --shadow: 0 2px 24px rgba(26,58,42,0.08);
+  --shadow-hover: 0 8px 40px rgba(26,58,42,0.16);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+header {
+  background: var(--forest);
+  color: var(--cream);
+  padding: 3rem 2rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+header::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 320px; height: 320px;
+  border-radius: 50%;
+  background: rgba(122,184,150,0.12);
+  pointer-events: none;
+}
+header::after {
+  content: '';
+  position: absolute;
+  bottom: -40px; left: 10%;
+  width: 180px; height: 180px;
+  border-radius: 50%;
+  background: rgba(200,147,58,0.08);
+  pointer-events: none;
+}
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.header-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mint);
+  border: 1px solid rgba(122,184,150,0.4);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+header h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.15;
+  color: var(--cream);
+  margin-bottom: 0.75rem;
+}
+header h1 em {
+  font-style: italic;
+  color: var(--mint);
+}
+.header-sub {
+  font-size: 15px;
+  color: rgba(245,240,232,0.7);
+  max-width: 560px;
+  margin-bottom: 1.75rem;
+}
+.header-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.hstat {
+  display: flex;
+  flex-direction: column;
+}
+.hstat-num {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2rem;
+  color: var(--mint);
+  line-height: 1;
+}
+.hstat-lbl {
+  font-size: 12px;
+  color: rgba(245,240,232,0.6);
+  margin-top: 2px;
+}
+
+/* ── EXPLANATION BOX ── */
+.explainer {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+.explainer-inner {
+  background: var(--forest);
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+.exp-block h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1rem;
+  color: var(--mint);
+  margin-bottom: 0.5rem;
+}
+.exp-block ul {
+  list-style: none;
+  padding: 0;
+}
+.exp-block ul li {
+  font-size: 13px;
+  color: rgba(245,240,232,0.8);
+  padding: 3px 0;
+  display: flex;
+  gap: 8px;
+}
+.exp-block ul li::before {
+  content: '→';
+  color: var(--mint);
+  flex-shrink: 0;
+}
+
+/* ── FILTERS ── */
+.filters-wrap {
+  max-width: 960px;
+  margin: 0 auto 1.5rem;
+  padding: 0 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.filter-label {
+  font-size: 12px;
+  color: var(--light);
+  font-weight: 500;
+  margin-right: 4px;
+}
+.filter-btn {
+  font-size: 12px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1.5px solid var(--pale);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.filter-btn:hover { border-color: var(--sage); color: var(--sage); }
+.filter-btn.active {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: var(--cream);
+}
+
+/* ── SECTION HEADER ── */
+.section-hdr {
+  max-width: 960px;
+  margin: 2rem auto 1rem;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.section-pip {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.section-hdr h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.3rem;
+  color: var(--forest);
+}
+.section-hdr span {
+  font-size: 12px;
+  color: var(--light);
+  margin-left: auto;
+  font-weight: 400;
+}
+
+/* ── CARDS ── */
+.cards-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rcard {
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: box-shadow 0.25s, transform 0.25s;
+  border-left: 4px solid transparent;
+  display: none;
+}
+.rcard.visible { display: flex; flex-direction: column; }
+.rcard:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+.rcard.tier-specialist { border-left-color: var(--sage); }
+.rcard.tier-global { border-left-color: var(--blue); }
+
+.card-body {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+.card-num {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.6rem;
+  color: var(--pale);
+  min-width: 2.2rem;
+  text-align: right;
+  line-height: 1;
+  margin-top: 2px;
+}
+.card-main { flex: 1; min-width: 0; }
+.card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+.card-name {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.2rem;
+  color: var(--forest);
+  line-height: 1.2;
+}
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+.tag {
+  font-size: 10.5px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+.tag-spec { background: #e0ede6; color: #2d5a3d; }
+.tag-global { background: var(--blue-pale); color: var(--blue); }
+.tag-hot { background: #fce8d0; color: #a85a00; }
+.tag-size { background: var(--sand); color: var(--muted); }
+.tag-priority { background: var(--gold-pale); color: #7a5500; }
+
+.card-desc {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-bottom: 10px;
+}
+.card-highlight {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.highlight-item {
+  font-size: 12px;
+  color: var(--sage);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.highlight-item::before { content: '✓'; font-weight: 600; }
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  padding: 0.875rem 1.5rem 1rem;
+  border-top: 1px solid #f0ede8;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.email-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--sand);
+  border-radius: 10px;
+  padding: 7px 14px;
+  font-size: 12.5px;
+  color: var(--ink);
+  font-family: 'DM Sans', monospace;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: all 0.2s;
+  flex: 1;
+  min-width: 0;
+}
+.email-pill:hover { background: var(--pale); border-color: var(--sage); }
+.email-pill .ep-icon { font-size: 14px; flex-shrink: 0; }
+.email-pill .ep-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.email-pill .ep-copy {
+  margin-left: auto;
+  font-size: 11px;
+  color: var(--light);
+  flex-shrink: 0;
+  transition: color 0.2s;
+}
+.email-pill:hover .ep-copy { color: var(--sage); }
+.email-pill.copied { background: #e0ede6; border-color: var(--sage); }
+.email-pill.copied .ep-copy { color: var(--sage); }
+
+.web-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--forest);
+  text-decoration: none;
+  padding: 7px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--pale);
+  transition: all 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.web-link:hover { background: var(--forest); color: var(--cream); border-color: var(--forest); }
+
+/* ── TIP CARD ── */
+.tip-section {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+.tip-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.tip-card {
+  background: var(--card-bg);
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--shadow);
+}
+.tip-card h4 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1rem;
+  color: var(--forest);
+  margin-bottom: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tip-card p, .tip-card li {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.tip-card ul { padding-left: 1rem; }
+.tip-card li { margin-bottom: 3px; }
+
+.tip-card.accent-gold { border-left: 4px solid var(--gold); }
+.tip-card.accent-forest { border-left: 4px solid var(--forest); }
+.tip-card.accent-red { border-left: 4px solid var(--red); }
+.tip-card.accent-sage { border-left: 4px solid var(--sage); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--forest);
+  color: rgba(245,240,232,0.6);
+  text-align: center;
+  padding: 2rem;
+  font-size: 12.5px;
+  margin-top: 3rem;
+}
+footer strong { color: var(--mint); }
+
+/* ── COPY TOAST ── */
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: var(--forest);
+  color: var(--cream);
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 13px;
+  z-index: 9999;
+  transition: transform 0.3s ease;
+  pointer-events: none;
+  white-space: nowrap;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 640px) {
+  header { padding: 2rem 1.25rem; }
+  .explainer-inner { grid-template-columns: 1fr; }
+  .tip-grid { grid-template-columns: 1fr; }
+  .card-body { flex-direction: column; gap: 0.75rem; }
+  .card-num { display: none; }
+  .cards-wrap, .filters-wrap, .section-hdr, .explainer, .tip-section { padding-left: 1.25rem; padding-right: 1.25rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="header-tag">Fiola Job Search · New Zealand 2026</div>
+    <h1>NZ Engineering<br>Recruitment <em>Guide</em></h1>
+    <p class="header-sub">Civil Engineer / Project Manager · 新西兰工程建设猎头完整指南 · 帮助Fiola通过Green List Tier 1快速拿到永久居留权</p>
+    <div class="header-stats">
+      <div class="hstat"><span class="hstat-num">15</span><span class="hstat-lbl">猎头公司</span></div>
+      <div class="hstat"><span class="hstat-num">9</span><span class="hstat-lbl">专业工程猎头</span></div>
+      <div class="hstat"><span class="hstat-num">6</span><span class="hstat-lbl">综合大猎头</span></div>
+      <div class="hstat"><span class="hstat-num">Tier 1</span><span class="hstat-lbl">Green List直通PR</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- EXPLAINER -->
+<div class="explainer">
+  <div class="explainer-inner">
+    <div class="exp-block">
+      <h3>猎头能为Fiola做什么？</h3>
+      <ul>
+        <li>接触30–40%未公开的隐藏职位</li>
+        <li>了解哪些公司是INZ认证雇主</li>
+        <li>免费优化CV和面试辅导</li>
+        <li>引荐至Turner Townsend等目标公司</li>
+        <li>协助评估Green List Tier 1申请资格</li>
+      </ul>
+    </div>
+    <div class="exp-block">
+      <h3>Fiola为何对猎头有吸引力？</h3>
+      <ul>
+        <li>已在奥克兰居住，无需签证等待</li>
+        <li>奥克兰大学工程硕士，2025年毕业</li>
+        <li>工厂建设 + 数据中心PM双线经验</li>
+        <li>Civil Engineer在Green List Tier 1</li>
+        <li>目标明确，专注工程咨询方向</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- FILTERS -->
+<div class="filters-wrap">
+  <span class="filter-label">筛选：</span>
+  <button class="filter-btn active" onclick="filter('all',this)">全部 (15)</button>
+  <button class="filter-btn" onclick="filter('specialist',this)">专业工程猎头 (9)</button>
+  <button class="filter-btn" onclick="filter('global',this)">综合大猎头 (6)</button>
+  <button class="filter-btn" onclick="filter('hot',this)">🔥 强烈推荐 (5)</button>
+</div>
+
+<!-- SPECIALIST SECTION -->
+<div class="section-hdr" id="sec-specialist">
+  <span class="section-pip" style="background:#4a7c5a;"></span>
+  <h2>专业工程 / 建设猎头</h2>
+  <span>最对口 · 直接接触Civil Engineer职位</span>
+</div>
+
+<div class="cards-wrap">
+
+  <!-- 1 Allerton -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="true">
+    <div class="card-body">
+      <div class="card-num">01</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Allerton Recruitment</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">专业建设/工程猎头</span>
+          <span class="tag tag-hot">🔥 强烈推荐</span>
+          <span class="tag tag-size">NZ本土 · 奥克兰 · 2011</span>
+        </div>
+        <p class="card-desc">NZ最专注Construction和Civil Engineering的猎头。创始人Mark Robinson有超过25年行业经验，与Turner & Townsend、WSP、Beca等顶级公司直接合作。特别擅长帮助海外工程师落地NZ——有大量南非、英国工程师成功案例，对Fiola这类情况驾轻就熟。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">Civil Engineer核心专长</span>
+          <span class="highlight-item">大量未公开职位</span>
+          <span class="highlight-item">帮助海外候选人入市经验丰富</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'mark@allertonrecruitment.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">mark@allertonrecruitment.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.allertonrecruitment.co.nz/register/" target="_blank">官网注册 →</a>
+    </div>
+  </div>
+
+  <!-- 2 RobLawMax -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="true">
+    <div class="card-body">
+      <div class="card-num">02</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">RobLawMax Recruitment</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">专业工程/建设猎头</span>
+          <span class="tag tag-hot">🔥 强烈推荐</span>
+          <span class="tag tag-size">NZ+澳洲 · 33年 · ISO认证</span>
+        </div>
+        <p class="card-desc">NZ最大独立工程专业猎头之一，奥克兰Quay Street实体办公室。Infrastructure/Civil/Construction PM全线覆盖，顾问团队本身有工程背景而非纯销售，沟通更专业。ISO 9001和ISO 45001双认证，服务质量有保障。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">Infrastructure/Civil PM专长</span>
+          <span class="highlight-item">奥克兰实体办公室</span>
+          <span class="highlight-item">ISO认证专业机构</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'auckland@roblawmax.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">auckland@roblawmax.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.roblawmax.co.nz/job-results" target="_blank">官网职位 →</a>
+    </div>
+  </div>
+
+  <!-- 3 Peak -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="true">
+    <div class="card-body">
+      <div class="card-num">03</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Peak Recruitment</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">工程/基础设施/环境猎头</span>
+          <span class="tag tag-hot">🔥 强烈推荐</span>
+          <span class="tag tag-size">NZ本土 · 奥克兰</span>
+        </div>
+        <p class="card-desc">专注Engineering、Infrastructure和Environment三大领域，在Civil Engineer职位上尤其活跃。2026年市场表现积极，有专门针对Senior/Intermediate Civil Engineer的数据库，提供个性化顾问服务而非批量处理。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">Civil Engineer数据库专精</span>
+          <span class="highlight-item">个性化服务</span>
+          <span class="highlight-item">主动推送匹配职位</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'jobs@peakrecruitment.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">jobs@peakrecruitment.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://peakrecruitment.co.nz/" target="_blank">官网注册 →</a>
+    </div>
+  </div>
+
+  <!-- 4 84 Recruitment -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="true">
+    <div class="card-body">
+      <div class="card-num">04</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">84 Recruitment</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">工程/建设/基础设施猎头</span>
+          <span class="tag tag-hot">🔥 强烈推荐</span>
+          <span class="tag tag-size">NZ本土 · Takapuna北岸</span>
+        </div>
+        <p class="card-desc">总部在奥克兰北岸Takapuna（与Belmont相邻），专注Civil Design、Infrastructure和Construction PM。特别重要：他们有大量不在SEEK上公开的独家职位——与顾问建立关系是接触这些机会的唯一途径。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">北岸本地猎头</span>
+          <span class="highlight-item">大量独家未公开职位</span>
+          <span class="highlight-item">Land Development/Civil Design专长</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'info@84recruitment.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">info@84recruitment.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.84recruitment.co.nz/disciplines/engineering" target="_blank">官网职位 →</a>
+    </div>
+  </div>
+
+  <!-- 5 Harper Smith -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">05</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Harper Smith Recruitment</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">工程/建设/制造猎头</span>
+          <span class="tag tag-size">奥克兰 + 陶朗加 + 基督城</span>
+        </div>
+        <p class="card-desc">专注Engineering、Construction和Manufacturing三大领域，特别擅长中高级管理岗位。NZ、澳洲和全球网络，适合目标职位是Senior/Lead级别的候选人。与主要工程咨询公司和承包商均有直接合作。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">中高级管理职位专长</span>
+          <span class="highlight-item">全国多地覆盖</span>
+          <span class="highlight-item">澳洲市场也可对接</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'jobs@harpersmith.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">jobs@harpersmith.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://harpersmith.co.nz/" target="_blank">官网注册 →</a>
+    </div>
+  </div>
+
+  <!-- 6 Beyond -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">06</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Beyond Recruitment</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">工程技术猎头</span>
+          <span class="tag tag-size">NZ本土 · 奥克兰</span>
+        </div>
+        <p class="card-desc">NZ本土知名猎头，有专门工程技术部门，Civil和结构工程师一直是核心业务线。覆盖Auckland基础设施项目，顾问会主动在候选人数据库中搜索匹配职位，注册后无需主动出击。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">工程技术专门部门</span>
+          <span class="highlight-item">NZ本土品牌</span>
+          <span class="highlight-item">主动匹配服务</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'engineering@beyondrecruitment.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">engineering@beyondrecruitment.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.beyondrecruitment.co.nz/disciplines/engineering-and-technical" target="_blank">官网注册 →</a>
+    </div>
+  </div>
+
+  <!-- 7 Archway -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">07</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Archway Recruitment</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">建设/专业服务猎头</span>
+          <span class="tag tag-size">NZ本土</span>
+        </div>
+        <p class="card-desc">专注Built Environment和Professional Services两大板块，Project Manager职位是其核心业务。与RDT Pacific、RCP等NZ本土工程咨询公司有直接合作关系，适合寻找PM类职位的候选人。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">Built Environment专长</span>
+          <span class="highlight-item">PM职位为核心</span>
+          <span class="highlight-item">本土咨询公司网络</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'hello@archwayrecruitment.com')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">hello@archwayrecruitment.com</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.archwayrecruitment.com/" target="_blank">官网注册 →</a>
+    </div>
+  </div>
+
+  <!-- 8 Platinum -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">08</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Platinum Recruitment</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">工程/建设猎头</span>
+          <span class="tag tag-size">NZ本土 · 奥克兰</span>
+        </div>
+        <p class="card-desc">在SEEK平台有专门Civil Engineer Expression of Interest收集通道，适合主动注册候选人进入其数据库。与各类NZ工程公司有合作，提倡多样性包容性招聘，对国际背景候选人友好。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">Civil Engineer EOI专门通道</span>
+          <span class="highlight-item">多样性招聘倡导者</span>
+          <span class="highlight-item">国际候选人友好</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'engineering@platinumrecruitment.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">engineering@platinumrecruitment.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.platinumrecruitment.co.nz/jobs/civil-engineer" target="_blank">查看职位 →</a>
+    </div>
+  </div>
+
+  <!-- 9 NES Fircroft -->
+  <div class="rcard tier-specialist visible" data-tier="specialist" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">09</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">NES Fircroft</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">能源/基础设施猎头</span>
+          <span class="tag tag-global">全球 · NZ团队</span>
+          <span class="tag tag-size">全球专业工程猎头</span>
+        </div>
+        <p class="card-desc">专注Power、Energy和Infrastructure行业的全球专业猎头，NZ市场覆盖Civil PM和工程技术岗位。对工业设施建设PM方向有丰富职位资源，适合Fiola工厂建设PM的方向定位。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">工业设施PM方向</span>
+          <span class="highlight-item">能源/基础设施专长</span>
+          <span class="highlight-item">全球网络</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'nz@nesfircroft.com')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">nz@nesfircroft.com</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.nesfircroft.com/regions/recruitment-in-oceania/new-zealand-jobs/" target="_blank">官网注册 →</a>
+    </div>
+  </div>
+
+</div><!-- /cards-wrap -->
+
+<!-- GLOBAL SECTION -->
+<div class="section-hdr" id="sec-global">
+  <span class="section-pip" style="background:#2a4a7a;"></span>
+  <h2>综合大猎头 — 工程部门</h2>
+  <span>规模大 · 独家职位多 · 同步覆盖</span>
+</div>
+
+<div class="cards-wrap">
+
+  <!-- 10 Hays -->
+  <div class="rcard tier-global visible" data-tier="global" data-hot="true">
+    <div class="card-body">
+      <div class="card-num">10</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Hays New Zealand</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-global">全球最大猎头 · 工程部门</span>
+          <span class="tag tag-hot">🔥 强烈推荐</span>
+          <span class="tag tag-size">全国多城市办公室</span>
+        </div>
+        <p class="card-desc">NZ最大综合猎头，工程部门有专职Civil和Construction PM顾问。持有大量Turner & Townsend、WSP、AECOM等公司的独家职位，不注册就看不到。在线注册系统可自动推送匹配职位，属于必须覆盖的渠道。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">持有T&T、WSP独家职位</span>
+          <span class="highlight-item">自动职位匹配推送</span>
+          <span class="highlight-item">NZ覆盖最广</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'auckland.engineering@hays.com')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">auckland.engineering@hays.com</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.hays.net.nz/jobs/engineering" target="_blank">在线注册 →</a>
+    </div>
+  </div>
+
+  <!-- 11 Randstad -->
+  <div class="rcard tier-global visible" data-tier="global" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">11</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Randstad New Zealand</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-global">全球第二大猎头 · 工程部门</span>
+          <span class="tag tag-size">全球规模</span>
+        </div>
+        <p class="card-desc">全球第二大猎头，NZ工程部门覆盖Civil和PM方向，注册后自动匹配职位推送系统成熟。适合广撒网策略，与公共和私人建设客户均有合作。技术类职位数据库庞大。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">自动职位推送系统</span>
+          <span class="highlight-item">公私双线覆盖</span>
+          <span class="highlight-item">技术类数据库庞大</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'engineering.nz@randstad.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">engineering.nz@randstad.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.randstad.co.nz/jobs/engineering/" target="_blank">在线注册 →</a>
+    </div>
+  </div>
+
+  <!-- 12 Michael Page -->
+  <div class="rcard tier-global visible" data-tier="global" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">12</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Michael Page Engineering NZ</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-global">全球猎头 · 奥克兰办公室</span>
+          <span class="tag tag-size">中高级职位专长</span>
+        </div>
+        <p class="card-desc">专注中高级工程管理职位的全球猎头，PM和Civil Engineer Senior级别对口。与大型顾问公司（如Turner & Townsend级别）合作紧密，适合目标职位在Senior/Lead级别的候选人。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">中高级管理职位专长</span>
+          <span class="highlight-item">顾问公司合作紧密</span>
+          <span class="highlight-item">全球职业发展视野</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'engineering.nz@michaelpage.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">engineering.nz@michaelpage.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.michaelpage.co.nz/" target="_blank">官网注册 →</a>
+    </div>
+  </div>
+
+  <!-- 13 Adecco -->
+  <div class="rcard tier-global visible" data-tier="global" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">13</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Adecco New Zealand</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-global">全球最大猎头集团</span>
+          <span class="tag tag-size">工程技术部门</span>
+        </div>
+        <p class="card-desc">全球规模最大的人力资源集团，NZ工程技术部门覆盖合同制和永久职位，适合同时考虑临时合同入场的候选人。在线系统强大，可同时覆盖合同制和永久两类职位。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">合同制+永久双线</span>
+          <span class="highlight-item">全球最大人力资源集团</span>
+          <span class="highlight-item">快速入场合同工选择</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'auckland@adecco.co.nz')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">auckland@adecco.co.nz</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.adecco.co.nz/find-a-job/" target="_blank">在线注册 →</a>
+    </div>
+  </div>
+
+  <!-- 14 Robert Half -->
+  <div class="rcard tier-global visible" data-tier="global" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">14</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">Robert Half New Zealand</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-global">全球知名猎头</span>
+          <span class="tag tag-size">专业服务/技术管理</span>
+        </div>
+        <p class="card-desc">全球知名专业服务猎头，覆盖工程管理和专业服务岗位。NZ本地团队，适合目标是工程咨询公司管理层的候选人，PM职位有一定资源。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">专业服务管理职位</span>
+          <span class="highlight-item">NZ本地顾问团队</span>
+          <span class="highlight-item">管理层候选人偏好</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'auckland@roberthalf.com')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">auckland@roberthalf.com</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://www.roberthalf.com/nz/en/jobs" target="_blank">在线注册 →</a>
+    </div>
+  </div>
+
+  <!-- 15 ConsultANZ -->
+  <div class="rcard tier-global visible" data-tier="global" data-hot="false">
+    <div class="card-body">
+      <div class="card-num">15</div>
+      <div class="card-main">
+        <div class="card-top">
+          <div class="card-name">ConsultANZ</div>
+        </div>
+        <div class="card-tags">
+          <span class="tag tag-spec">Civil/建设/测量专业猎头</span>
+          <span class="tag tag-size">澳洲+NZ · 中国背景友好</span>
+        </div>
+        <p class="card-desc">专注Civil Engineering、Construction和Surveying的澳新专业猎头，帮助海外工程师进入NZ市场经验丰富。创始人有NZ和中国市场背景，对有海外经验的候选人特别友好，Fiola的背景在这里是明显加分项。</p>
+        <div class="card-highlight">
+          <span class="highlight-item">海外候选人落地NZ专长</span>
+          <span class="highlight-item">中国背景友好</span>
+          <span class="highlight-item">Civil/Surveying双线</span>
+        </div>
+      </div>
+    </div>
+    <div class="card-actions">
+      <div class="email-pill" onclick="copyEmail(this,'nz@consultanz.com.au')">
+        <span class="ep-icon">✉</span>
+        <span class="ep-text">nz@consultanz.com.au</span>
+        <span class="ep-copy">点击复制</span>
+      </div>
+      <a class="web-link" href="https://consultanz.com.au/" target="_blank">官网注册 →</a>
+    </div>
+  </div>
+
+</div><!-- /cards-wrap -->
+
+<!-- TIPS -->
+<div class="tip-section">
+  <div class="section-hdr" style="padding:0;margin-bottom:1rem;">
+    <span class="section-pip" style="background:#c8933a;"></span>
+    <h2>投递策略 & 注意事项</h2>
+  </div>
+  <div class="tip-grid">
+    <div class="tip-card accent-gold">
+      <h4>📧 邮件主题模板</h4>
+      <p>写清楚这三点，猎头回复率显著提升：</p>
+      <br>
+      <p style="font-family:monospace;background:#f5f0e8;padding:10px;border-radius:8px;font-size:12px;line-height:1.8;">
+        主题：CV Registration – Civil Engineer / Project Manager | Master of Civil Engineering (Auckland, 2025) | NZ Resident<br><br>
+        正文核心：①已在奥克兰居住 ②有工作权 ③工厂建设PM经验 ④寻找Green List Tier 1职位
+      </p>
+    </div>
+    <div class="tip-card accent-forest">
+      <h4>⏰ 最佳投递时机</h4>
+      <ul>
+        <li>现在（5月底）投递：刚好在Q3旺季（7–9月）前</li>
+        <li>建议Q1或Q2提交INZ申请（Q4假期季最慢）</li>
+        <li>猎头注册后跟进周期约1–2周，现在就注册</li>
+        <li>专业猎头（1–9号）先注册，再覆盖综合猎头</li>
+      </ul>
+    </div>
+    <div class="tip-card accent-red">
+      <h4>⚠️ 重要提醒</h4>
+      <ul>
+        <li>猎头费用由雇主支付，候选人完全免费</li>
+        <li>同一职位不要通过多个猎头同时申请</li>
+        <li>部分公司有独家协议，只能通过指定猎头</li>
+        <li>Green List申请需要雇主是INZ认证雇主</li>
+        <li>猎头可以帮助确认目标公司的认证状态</li>
+      </ul>
+    </div>
+    <div class="tip-card accent-sage">
+      <h4>✅ Fiola的竞争优势</h4>
+      <ul>
+        <li>已在奥克兰居住，无需签证等待或搬迁</li>
+        <li>奥克兰大学工程硕士，NZ本地学历</li>
+        <li>工厂建设PM+数据中心方向，市场热点</li>
+        <li>Civil Engineer在Green List Tier 1，直通PR</li>
+        <li>中英双语，适合亚太区工程项目</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>为 <strong>Fiola</strong> 整理制作 · New Zealand Engineering Recruitment Guide 2026</p>
+  <p style="margin-top:6px;">Civil Engineer / Project Manager · Green List Tier 1 · Auckland</p>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✓ 邮箱已复制到剪贴板</div>
+
+<script>
+function copyEmail(el, email) {
+  navigator.clipboard.writeText(email).then(() => {
+    el.classList.add('copied');
+    el.querySelector('.ep-copy').textContent = '✓ 已复制';
+    showToast();
+    setTimeout(() => {
+      el.classList.remove('copied');
+      el.querySelector('.ep-copy').textContent = '点击复制';
+    }, 2000);
+  }).catch(() => {
+    const txt = document.createElement('textarea');
+    txt.value = email;
+    document.body.appendChild(txt);
+    txt.select();
+    document.execCommand('copy');
+    document.body.removeChild(txt);
+    el.querySelector('.ep-copy').textContent = '✓ 已复制';
+    showToast();
+    setTimeout(() => { el.querySelector('.ep-copy').textContent = '点击复制'; }, 2000);
+  });
+}
+
+function showToast() {
+  const t = document.getElementById('toast');
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+function filter(type, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.rcard').forEach(card => {
+    if (type === 'all') {
+      card.classList.add('visible');
+    } else if (type === 'specialist') {
+      card.classList.toggle('visible', card.dataset.tier === 'specialist');
+    } else if (type === 'global') {
+      card.classList.toggle('visible', card.dataset.tier === 'global');
+    } else if (type === 'hot') {
+      card.classList.toggle('visible', card.dataset.hot === 'true');
+    }
+  });
+  // show/hide section headers
+  const specSec = document.getElementById('sec-specialist');
+  const globSec = document.getElementById('sec-global');
+  if (type === 'global') { specSec.style.display='none'; globSec.style.display='flex'; }
+  else if (type === 'specialist') { specSec.style.display='flex'; globSec.style.display='none'; }
+  else { specSec.style.display='flex'; globSec.style.display='flex'; }
+}
+</script>
+</body>
+</html>
